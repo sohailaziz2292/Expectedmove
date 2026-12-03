@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-03T15:32:54.103990-05:00",
+  "built_at_et": "2026-12-03T15:58:31.271151-05:00",
   "cycle": {
-    "at_et": "2026-12-03T15:32:54.103743-05:00",
+    "at_et": "2026-12-03T15:58:31.270907-05:00",
     "phase": "session",
     "target_session": "2026-12-03",
     "display_session": "2026-12-03",
     "locked": true
   },
-  "seconds_to_lock": 60725,
+  "seconds_to_lock": 59188,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
