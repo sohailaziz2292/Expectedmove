@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-04T05:40:05.764557-05:00",
+  "built_at_et": "2026-12-04T08:33:54.727325-05:00",
   "cycle": {
-    "at_et": "2026-12-04T05:40:05.764387-05:00",
-    "phase": "refresh",
+    "at_et": "2026-12-04T08:33:54.727079-05:00",
+    "phase": "locked",
     "target_session": "2026-12-04",
     "display_session": "2026-12-04",
-    "locked": false
+    "locked": true
   },
-  "seconds_to_lock": 9894,
+  "seconds_to_lock": 258665,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
-    "state": "degraded",
-    "message": "Built with 1 data source warning(s)."
+    "state": "unlocked",
+    "message": "Published after the 8:25 ET freeze. Treat as provisional."
   },
   "list": {
     "schema_version": 3,
@@ -341,7 +341,7 @@
     "history": []
   },
   "phase_copy": {
-    "label": "Refreshing overnight",
-    "detail": "Rebuilding as earnings confirmations and after-hours prices arrive."
+    "label": "Locked",
+    "detail": "Frozen at 8:25 ET. This list will not change before the bell."
   }
 }
