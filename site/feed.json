@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-04T03:07:40.944318-05:00",
+  "built_at_et": "2026-12-04T05:40:05.764557-05:00",
   "cycle": {
-    "at_et": "2026-12-04T03:07:40.944118-05:00",
+    "at_et": "2026-12-04T05:40:05.764387-05:00",
     "phase": "refresh",
     "target_session": "2026-12-04",
     "display_session": "2026-12-04",
     "locked": false
   },
-  "seconds_to_lock": 19039,
+  "seconds_to_lock": 9894,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
     "state": "degraded",
-    "message": "Built with 2 data source warning(s)."
+    "message": "Built with 1 data source warning(s)."
   },
   "list": {
     "schema_version": 3,
     "target_session": "2026-12-04",
     "prior_session": "2026-12-03",
-    "generated_at_et": "2026-12-04T03:07:40.943322-05:00",
+    "generated_at_et": "2026-12-04T05:40:05.763409-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -28,13 +28,12 @@
       "polygon"
     ],
     "warnings": [
-      "fmp earnings unavailable: fmp: /earning_calendar failed after retries: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/earning_calendar?apikey=sZE3r56iuGJC7ZDwpA06Lq3gLDH6EBZy&from=2026-12-03&to=2026-12-04",
-      "no earnings calendar available \u2014 event weighting disabled"
+      "fmp earnings unavailable: fmp: /earning_calendar failed after retries: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/earning_calendar?apikey=sZE3r56iuGJC7ZDwpA06Lq3gLDH6EBZy&from=2026-12-03&to=2026-12-04"
     ],
     "counts": {
-      "universe": 45,
-      "scored": 42,
-      "skipped": 3,
+      "universe": 78,
+      "scored": 57,
+      "skipped": 21,
       "published": 15
     },
     "macro_events": [
@@ -198,8 +197,28 @@
         "note": "15.5x normal volume"
       },
       {
-        "symbol": "CCTG",
+        "symbol": "BBW",
         "rank": 9,
+        "expected_move_pct": 51.48,
+        "band": [
+          17.56,
+          85.41
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "earnings_bmo",
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 11.613,
+          "catalyst_weight": 3.1,
+          "rvol_bump": 1.43
+        },
+        "note": "Reports before the open; 10.9x normal volume"
+      },
+      {
+        "symbol": "CCTG",
+        "rank": 10,
         "expected_move_pct": 41.14,
         "band": [
           14.03,
@@ -218,7 +237,7 @@
       },
       {
         "symbol": "QXL",
-        "rank": 10,
+        "rank": 11,
         "expected_move_pct": 40.74,
         "band": [
           13.89,
@@ -237,7 +256,7 @@
       },
       {
         "symbol": "IONX",
-        "rank": 11,
+        "rank": 12,
         "expected_move_pct": 29.5,
         "band": [
           10.06,
@@ -256,7 +275,7 @@
       },
       {
         "symbol": "RGTX",
-        "rank": 12,
+        "rank": 13,
         "expected_move_pct": 29.15,
         "band": [
           9.94,
@@ -274,61 +293,41 @@
         "note": "3.7x normal volume"
       },
       {
-        "symbol": "NVDA",
-        "rank": 13,
-        "expected_move_pct": 12.29,
-        "band": [
-          4.19,
-          20.39
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "macro_sensitive",
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 8.779,
-          "catalyst_weight": 1.4
-        },
-        "note": "Reprices on scheduled macro data"
-      },
-      {
-        "symbol": "TSLA",
+        "symbol": "CHPT",
         "rank": 14,
-        "expected_move_pct": 6.9,
+        "expected_move_pct": 28.42,
         "band": [
-          2.35,
-          11.45
+          9.69,
+          47.15
         ],
         "confidence": 0.62,
         "catalysts": [
-          "macro_sensitive",
-          "momentum_carryover"
+          "earnings_amc_prior"
         ],
         "drivers": {
-          "baseline_vol": 4.931,
-          "catalyst_weight": 1.4
+          "baseline_vol": 8.484,
+          "catalyst_weight": 2.9,
+          "rvol_bump": 1.155
         },
-        "note": "Reprices on scheduled macro data"
+        "note": "Reported after yesterday's close; 2.4x normal volume"
       },
       {
-        "symbol": "QQQ",
+        "symbol": "AGX",
         "rank": 15,
-        "expected_move_pct": 4.58,
+        "expected_move_pct": 18.85,
         "band": [
-          1.56,
-          7.59
+          6.43,
+          31.28
         ],
         "confidence": 0.62,
         "catalysts": [
-          "macro_sensitive",
-          "momentum_carryover"
+          "earnings_amc_prior"
         ],
         "drivers": {
-          "baseline_vol": 3.268,
-          "catalyst_weight": 1.4
+          "baseline_vol": 6.501,
+          "catalyst_weight": 2.9
         },
-        "note": "Reprices on scheduled macro data"
+        "note": "Reported after yesterday's close"
       }
     ],
     "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
