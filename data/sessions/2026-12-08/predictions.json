@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-08",
   "prior_session": "2026-12-07",
-  "generated_at_et": "2026-12-08T02:17:16.756434-05:00",
+  "generated_at_et": "2026-12-08T06:13:56.296194-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,15 +15,34 @@
   ],
   "counts": {
     "universe": 71,
-    "scored": 48,
-    "skipped": 23,
+    "scored": 47,
+    "skipped": 24,
     "published": 15
   },
   "macro_events": [],
   "predictions": [
     {
-      "symbol": "TWG",
+      "symbol": "POAS",
       "rank": 1,
+      "expected_move_pct": 76.17,
+      "band": [
+        25.97,
+        126.36
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 37.592,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "267.3x normal volume"
+    },
+    {
+      "symbol": "TWG",
+      "rank": 2,
       "expected_move_pct": 69.3,
       "band": [
         23.63,
@@ -42,7 +61,7 @@
     },
     {
       "symbol": "STAK",
-      "rank": 2,
+      "rank": 3,
       "expected_move_pct": 63.02,
       "band": [
         21.49,
@@ -60,42 +79,23 @@
       "note": "3.3x normal volume"
     },
     {
-      "symbol": "ARQQ",
-      "rank": 3,
-      "expected_move_pct": 60.97,
-      "band": [
-        20.79,
-        101.15
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "earnings_amc_prior"
-      ],
-      "drivers": {
-        "baseline_vol": 15.853,
-        "catalyst_weight": 2.9,
-        "rvol_bump": 1.326
-      },
-      "note": "Reported after yesterday's close; 6.1x normal volume"
-    },
-    {
-      "symbol": "EPRX",
+      "symbol": "TANH",
       "rank": 4,
-      "expected_move_pct": 53.94,
+      "expected_move_pct": 45.14,
       "band": [
-        18.39,
-        89.48
+        15.39,
+        74.89
       ],
       "confidence": 0.62,
       "catalysts": [
         "momentum_carryover"
       ],
       "drivers": {
-        "baseline_vol": 26.621,
+        "baseline_vol": 22.278,
         "catalyst_weight": 1.4,
         "rvol_bump": 1.447
       },
-      "note": "57.8x normal volume"
+      "note": "28.5x normal volume"
     },
     {
       "symbol": "SNDQ",
@@ -208,27 +208,8 @@
       "note": "210.3x normal volume"
     },
     {
-      "symbol": "SAIL",
-      "rank": 11,
-      "expected_move_pct": 25.62,
-      "band": [
-        8.74,
-        42.51
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "earnings_bmo"
-      ],
-      "drivers": {
-        "baseline_vol": 7.179,
-        "catalyst_weight": 3.1,
-        "rvol_bump": 1.151
-      },
-      "note": "Reports before the open; 2.3x normal volume"
-    },
-    {
       "symbol": "BKV",
-      "rank": 12,
+      "rank": 11,
       "expected_move_pct": 21.27,
       "band": [
         7.25,
@@ -247,7 +228,7 @@
     },
     {
       "symbol": "ZCSH",
-      "rank": 13,
+      "rank": 12,
       "expected_move_pct": 20.8,
       "band": [
         7.09,
@@ -265,42 +246,61 @@
       "note": "2.7x normal volume"
     },
     {
-      "symbol": "OXM",
-      "rank": 14,
-      "expected_move_pct": 19.56,
+      "symbol": "ASO",
+      "rank": 13,
+      "expected_move_pct": 14.81,
       "band": [
-        6.67,
-        32.46
+        5.05,
+        24.57
       ],
       "confidence": 0.62,
       "catalysts": [
         "earnings_bmo"
       ],
       "drivers": {
-        "baseline_vol": 5.523,
+        "baseline_vol": 4.126,
         "catalyst_weight": 3.1,
-        "rvol_bump": 1.143
+        "rvol_bump": 1.158
       },
-      "note": "Reports before the open; 2.2x normal volume"
+      "note": "Reports before the open; 2.4x normal volume"
     },
     {
-      "symbol": "TSLR",
-      "rank": 15,
-      "expected_move_pct": 19.48,
+      "symbol": "UNFI",
+      "rank": 14,
+      "expected_move_pct": 13.39,
       "band": [
-        6.64,
-        32.31
+        4.57,
+        22.22
       ],
       "confidence": 0.62,
       "catalysts": [
+        "earnings_bmo"
+      ],
+      "drivers": {
+        "baseline_vol": 3.827,
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.129
+      },
+      "note": "Reports before the open; 2.0x normal volume"
+    },
+    {
+      "symbol": "NVDA",
+      "rank": 15,
+      "expected_move_pct": 13.38,
+      "band": [
+        4.56,
+        22.19
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "macro_sensitive",
         "momentum_carryover"
       ],
       "drivers": {
-        "baseline_vol": 11.628,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.196
+        "baseline_vol": 9.556,
+        "catalyst_weight": 1.4
       },
-      "note": "3.0x normal volume"
+      "note": "Reprices on scheduled macro data"
     }
   ],
   "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
