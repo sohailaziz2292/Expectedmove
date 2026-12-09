@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-09T00:51:09.033308-05:00",
+  "built_at_et": "2026-12-09T06:57:05.657708-05:00",
   "cycle": {
-    "at_et": "2026-12-09T00:51:09.033026-05:00",
+    "at_et": "2026-12-09T06:57:05.657496-05:00",
     "phase": "refresh",
     "target_session": "2026-12-09",
     "display_session": "2026-12-09",
     "locked": false
   },
-  "seconds_to_lock": 27230,
+  "seconds_to_lock": 5274,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2026-12-09",
     "prior_session": "2026-12-08",
-    "generated_at_et": "2026-12-09T00:51:09.031996-05:00",
+    "generated_at_et": "2026-12-09T06:57:05.656509-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -32,8 +32,8 @@
     ],
     "counts": {
       "universe": 70,
-      "scored": 49,
-      "skipped": 21,
+      "scored": 48,
+      "skipped": 22,
       "published": 15
     },
     "macro_events": [],
@@ -96,27 +96,8 @@
         "note": "8.2x normal volume"
       },
       {
-        "symbol": "VEEA",
-        "rank": 4,
-        "expected_move_pct": 58.33,
-        "band": [
-          19.89,
-          96.77
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 28.789,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "26.3x normal volume"
-      },
-      {
         "symbol": "QXL",
-        "rank": 5,
+        "rank": 4,
         "expected_move_pct": 54.67,
         "band": [
           18.64,
@@ -135,7 +116,7 @@
       },
       {
         "symbol": "MYND",
-        "rank": 6,
+        "rank": 5,
         "expected_move_pct": 45.86,
         "band": [
           15.64,
@@ -154,7 +135,7 @@
       },
       {
         "symbol": "SPWR",
-        "rank": 7,
+        "rank": 6,
         "expected_move_pct": 42.07,
         "band": [
           14.35,
@@ -173,7 +154,7 @@
       },
       {
         "symbol": "LAES",
-        "rank": 8,
+        "rank": 7,
         "expected_move_pct": 33.55,
         "band": [
           11.44,
@@ -192,7 +173,7 @@
       },
       {
         "symbol": "SOXL",
-        "rank": 9,
+        "rank": 8,
         "expected_move_pct": 30.99,
         "band": [
           10.57,
@@ -210,7 +191,7 @@
       },
       {
         "symbol": "RPGL",
-        "rank": 10,
+        "rank": 9,
         "expected_move_pct": 24.78,
         "band": [
           8.45,
@@ -229,7 +210,7 @@
       },
       {
         "symbol": "COGT",
-        "rank": 11,
+        "rank": 10,
         "expected_move_pct": 22.14,
         "band": [
           7.55,
@@ -248,7 +229,7 @@
       },
       {
         "symbol": "ANNX",
-        "rank": 12,
+        "rank": 11,
         "expected_move_pct": 20.85,
         "band": [
           7.11,
@@ -267,7 +248,7 @@
       },
       {
         "symbol": "PLAB",
-        "rank": 13,
+        "rank": 12,
         "expected_move_pct": 20.73,
         "band": [
           7.07,
@@ -285,27 +266,27 @@
         "note": "Reports before the open"
       },
       {
-        "symbol": "RH",
-        "rank": 14,
-        "expected_move_pct": 18.99,
+        "symbol": "USDE",
+        "rank": 13,
+        "expected_move_pct": 19.12,
         "band": [
-          6.47,
-          31.5
+          6.52,
+          31.72
         ],
         "confidence": 0.62,
         "catalysts": [
-          "earnings_bmo"
+          "momentum_carryover"
         ],
         "drivers": {
-          "baseline_vol": 5.78,
-          "catalyst_weight": 3.1,
-          "rvol_bump": 1.06
+          "baseline_vol": 12.829,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.065
         },
-        "note": "Reports before the open"
+        "note": "Elevated baseline volatility"
       },
       {
         "symbol": "WOOF",
-        "rank": 15,
+        "rank": 14,
         "expected_move_pct": 17.2,
         "band": [
           5.86,
@@ -321,6 +302,25 @@
           "rvol_bump": 1.197
         },
         "note": "Reported after yesterday's close; 3.0x normal volume"
+      },
+      {
+        "symbol": "NAVN",
+        "rank": 15,
+        "expected_move_pct": 14.5,
+        "band": [
+          4.94,
+          24.05
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "earnings_amc_prior"
+        ],
+        "drivers": {
+          "baseline_vol": 4.299,
+          "catalyst_weight": 2.9,
+          "rvol_bump": 1.163
+        },
+        "note": "Reported after yesterday's close; 2.5x normal volume"
       }
     ],
     "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
