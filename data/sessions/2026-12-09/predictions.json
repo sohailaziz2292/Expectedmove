@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-09",
   "prior_session": "2026-12-08",
-  "generated_at_et": "2026-12-09T00:01:04.877477-05:00",
+  "generated_at_et": "2026-12-09T00:51:09.031996-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 70,
-    "scored": 50,
-    "skipped": 20,
+    "scored": 49,
+    "skipped": 21,
     "published": 15
   },
   "macro_events": [],
@@ -249,27 +249,46 @@
       "note": "3.7x normal volume"
     },
     {
-      "symbol": "AVAV",
+      "symbol": "PLAB",
       "rank": 13,
-      "expected_move_pct": 18.66,
+      "expected_move_pct": 20.73,
       "band": [
-        6.36,
-        30.95
+        7.07,
+        34.4
       ],
       "confidence": 0.62,
       "catalysts": [
-        "earnings_amc_prior"
+        "earnings_bmo"
+      ],
+      "drivers": {
+        "baseline_vol": 6.057,
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.104
+      },
+      "note": "Reports before the open"
+    },
+    {
+      "symbol": "RH",
+      "rank": 14,
+      "expected_move_pct": 18.99,
+      "band": [
+        6.47,
+        31.5
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_bmo"
       ],
       "drivers": {
         "baseline_vol": 5.78,
-        "catalyst_weight": 2.9,
-        "rvol_bump": 1.113
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.06
       },
-      "note": "Reported after yesterday's close"
+      "note": "Reports before the open"
     },
     {
       "symbol": "WOOF",
-      "rank": 14,
+      "rank": 15,
       "expected_move_pct": 17.2,
       "band": [
         5.86,
@@ -285,25 +304,6 @@
         "rvol_bump": 1.197
       },
       "note": "Reported after yesterday's close; 3.0x normal volume"
-    },
-    {
-      "symbol": "NAVN",
-      "rank": 15,
-      "expected_move_pct": 14.5,
-      "band": [
-        4.94,
-        24.05
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "earnings_amc_prior"
-      ],
-      "drivers": {
-        "baseline_vol": 4.299,
-        "catalyst_weight": 2.9,
-        "rvol_bump": 1.163
-      },
-      "note": "Reported after yesterday's close; 2.5x normal volume"
     }
   ],
   "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
