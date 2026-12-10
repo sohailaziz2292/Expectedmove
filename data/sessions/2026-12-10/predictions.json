@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-10",
   "prior_session": "2026-12-09",
-  "generated_at_et": "2026-12-10T04:04:50.071933-05:00",
+  "generated_at_et": "2026-12-10T04:42:48.531117-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 77,
-    "scored": 50,
-    "skipped": 27,
+    "scored": 49,
+    "skipped": 28,
     "published": 15
   },
   "macro_events": [
@@ -199,27 +199,8 @@
       "note": "13.1x normal volume"
     },
     {
-      "symbol": "ASYS",
-      "rank": 10,
-      "expected_move_pct": 24.6,
-      "band": [
-        8.39,
-        40.81
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "earnings_amc_prior"
-      ],
-      "drivers": {
-        "baseline_vol": 7.273,
-        "catalyst_weight": 2.9,
-        "rvol_bump": 1.166
-      },
-      "note": "Reported after yesterday's close; 2.5x normal volume"
-    },
-    {
       "symbol": "CIEN",
-      "rank": 11,
+      "rank": 10,
       "expected_move_pct": 23.78,
       "band": [
         8.11,
@@ -237,7 +218,7 @@
     },
     {
       "symbol": "JACK",
-      "rank": 12,
+      "rank": 11,
       "expected_move_pct": 23.19,
       "band": [
         7.91,
@@ -256,7 +237,7 @@
     },
     {
       "symbol": "MBX",
-      "rank": 13,
+      "rank": 12,
       "expected_move_pct": 22.48,
       "band": [
         7.66,
@@ -275,7 +256,7 @@
     },
     {
       "symbol": "BTDR",
-      "rank": 14,
+      "rank": 13,
       "expected_move_pct": 21.57,
       "band": [
         7.36,
@@ -294,7 +275,7 @@
     },
     {
       "symbol": "FEIM",
-      "rank": 15,
+      "rank": 14,
       "expected_move_pct": 20.35,
       "band": [
         6.94,
@@ -310,6 +291,25 @@
         "rvol_bump": 1.116
       },
       "note": "Reported after yesterday's close"
+    },
+    {
+      "symbol": "UEC",
+      "rank": 15,
+      "expected_move_pct": 19.46,
+      "band": [
+        6.63,
+        32.28
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_bmo"
+      ],
+      "drivers": {
+        "baseline_vol": 5.809,
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.08
+      },
+      "note": "Reports before the open"
     }
   ],
   "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
