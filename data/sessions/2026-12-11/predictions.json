@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-11",
   "prior_session": "2026-12-10",
-  "generated_at_et": "2026-12-11T05:28:21.848172-05:00",
+  "generated_at_et": "2026-12-11T06:04:59.371514-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 56,
-    "scored": 49,
-    "skipped": 7,
+    "scored": 48,
+    "skipped": 8,
     "published": 15
   },
   "macro_events": [],
