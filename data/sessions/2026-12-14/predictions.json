@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-14",
   "prior_session": "2026-12-11",
-  "generated_at_et": "2026-12-11T22:11:52.543382-05:00",
+  "generated_at_et": "2026-12-12T05:44:01.348520-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 72,
-    "scored": 42,
-    "skipped": 30,
+    "scored": 44,
+    "skipped": 28,
     "published": 15
   },
   "macro_events": [],
@@ -62,10 +62,10 @@
     {
       "symbol": "IREX",
       "rank": 3,
-      "expected_move_pct": 42.17,
+      "expected_move_pct": 42.22,
       "band": [
-        14.38,
-        69.97
+        14.4,
+        70.04
       ],
       "confidence": 0.62,
       "catalysts": [
@@ -74,7 +74,7 @@
       "drivers": {
         "baseline_vol": 28.743,
         "catalyst_weight": 1.4,
-        "rvol_bump": 1.048
+        "rvol_bump": 1.049
       },
       "note": "Elevated baseline volatility"
     },
@@ -138,10 +138,10 @@
     {
       "symbol": "DLLL",
       "rank": 7,
-      "expected_move_pct": 32.74,
+      "expected_move_pct": 32.78,
       "band": [
-        11.17,
-        54.32
+        11.18,
+        54.38
       ],
       "confidence": 0.62,
       "catalysts": [
@@ -150,7 +150,7 @@
       "drivers": {
         "baseline_vol": 20.949,
         "catalyst_weight": 1.4,
-        "rvol_bump": 1.116
+        "rvol_bump": 1.118
       },
       "note": "Elevated baseline volatility"
     },
@@ -230,8 +230,27 @@
       "note": "3.8x normal volume"
     },
     {
-      "symbol": "ALMS",
+      "symbol": "SFIX",
       "rank": 12,
+      "expected_move_pct": 19.19,
+      "band": [
+        6.54,
+        31.83
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 9.47,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "14.9x normal volume"
+    },
+    {
+      "symbol": "ALMS",
+      "rank": 13,
       "expected_move_pct": 18.91,
       "band": [
         6.45,
@@ -247,25 +266,6 @@
         "rvol_bump": 1.255
       },
       "note": "4.1x normal volume"
-    },
-    {
-      "symbol": "RH",
-      "rank": 13,
-      "expected_move_pct": 18.42,
-      "band": [
-        6.28,
-        30.57
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 9.484,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.388
-      },
-      "note": "8.6x normal volume"
     },
     {
       "symbol": "NVDA",
