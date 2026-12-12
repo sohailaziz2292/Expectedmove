@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-14",
   "prior_session": "2026-12-11",
-  "generated_at_et": "2026-12-12T05:44:01.348520-05:00",
+  "generated_at_et": "2026-12-12T06:11:20.061981-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 72,
-    "scored": 44,
-    "skipped": 28,
+    "scored": 41,
+    "skipped": 31,
     "published": 15
   },
   "macro_events": [],
@@ -155,27 +155,8 @@
       "note": "Elevated baseline volatility"
     },
     {
-      "symbol": "FISN",
-      "rank": 8,
-      "expected_move_pct": 29.57,
-      "band": [
-        10.08,
-        49.06
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 15.15,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.394
-      },
-      "note": "8.9x normal volume"
-    },
-    {
       "symbol": "SOXL",
-      "rank": 9,
+      "rank": 8,
       "expected_move_pct": 28.08,
       "band": [
         9.58,
@@ -192,27 +173,8 @@
       "note": "Elevated baseline volatility"
     },
     {
-      "symbol": "XTLB",
-      "rank": 10,
-      "expected_move_pct": 24.47,
-      "band": [
-        8.34,
-        40.59
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 12.075,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "11764.4x normal volume"
-    },
-    {
       "symbol": "GMEU",
-      "rank": 11,
+      "rank": 9,
       "expected_move_pct": 22.55,
       "band": [
         7.69,
@@ -230,27 +192,8 @@
       "note": "3.8x normal volume"
     },
     {
-      "symbol": "SFIX",
-      "rank": 12,
-      "expected_move_pct": 19.19,
-      "band": [
-        6.54,
-        31.83
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 9.47,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "14.9x normal volume"
-    },
-    {
       "symbol": "ALMS",
-      "rank": 13,
+      "rank": 10,
       "expected_move_pct": 18.91,
       "band": [
         6.45,
@@ -266,6 +209,63 @@
         "rvol_bump": 1.255
       },
       "note": "4.1x normal volume"
+    },
+    {
+      "symbol": "RH",
+      "rank": 11,
+      "expected_move_pct": 18.42,
+      "band": [
+        6.28,
+        30.57
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 9.484,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.388
+      },
+      "note": "8.6x normal volume"
+    },
+    {
+      "symbol": "AVGX",
+      "rank": 12,
+      "expected_move_pct": 17.71,
+      "band": [
+        6.04,
+        29.39
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 10.498,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.205
+      },
+      "note": "3.1x normal volume"
+    },
+    {
+      "symbol": "JOUT",
+      "rank": 13,
+      "expected_move_pct": 15.62,
+      "band": [
+        5.33,
+        25.91
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 8.34,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.338
+      },
+      "note": "6.5x normal volume"
     },
     {
       "symbol": "NVDA",
