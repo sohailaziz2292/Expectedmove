@@ -1,0 +1,308 @@
+{
+  "schema_version": 3,
+  "target_session": "2026-12-17",
+  "prior_session": "2026-12-16",
+  "generated_at_et": "2026-12-16T20:38:07.733411-05:00",
+  "phase": "refresh",
+  "locked": false,
+  "locked_at_et": null,
+  "sources": [
+    "finnhub",
+    "polygon"
+  ],
+  "warnings": [
+    "fmp earnings unavailable: fmp: /earning_calendar failed after retries: 403 Client Error: Forbidden for url: https://financialmodelingprep.com/api/v3/earning_calendar?apikey=sZE3r56iuGJC7ZDwpA06Lq3gLDH6EBZy&from=2026-12-16&to=2026-12-17"
+  ],
+  "counts": {
+    "universe": 67,
+    "scored": 49,
+    "skipped": 18,
+    "published": 15
+  },
+  "macro_events": [],
+  "predictions": [
+    {
+      "symbol": "CBRZ",
+      "rank": 1,
+      "expected_move_pct": 66.76,
+      "band": [
+        22.77,
+        110.76
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 32.949,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "15.1x normal volume"
+    },
+    {
+      "symbol": "NWGL",
+      "rank": 2,
+      "expected_move_pct": 61.17,
+      "band": [
+        20.86,
+        101.49
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 30.192,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "188.0x normal volume"
+    },
+    {
+      "symbol": "ANNX",
+      "rank": 3,
+      "expected_move_pct": 44.95,
+      "band": [
+        15.33,
+        74.57
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 23.094,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.39
+      },
+      "note": "8.7x normal volume"
+    },
+    {
+      "symbol": "HCAI",
+      "rank": 4,
+      "expected_move_pct": 41.78,
+      "band": [
+        14.25,
+        69.32
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 20.622,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "2466.7x normal volume"
+    },
+    {
+      "symbol": "CORD",
+      "rank": 5,
+      "expected_move_pct": 34.13,
+      "band": [
+        11.64,
+        56.62
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 22.949,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.062
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "SNDQ",
+      "rank": 6,
+      "expected_move_pct": 33.95,
+      "band": [
+        11.58,
+        56.32
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 22.833,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.062
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "LAES",
+      "rank": 7,
+      "expected_move_pct": 32.48,
+      "band": [
+        11.08,
+        53.89
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 21.609,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.074
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "SKIL",
+      "rank": 8,
+      "expected_move_pct": 32.21,
+      "band": [
+        10.98,
+        53.44
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 15.898,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "904.1x normal volume"
+    },
+    {
+      "symbol": "FCEL",
+      "rank": 9,
+      "expected_move_pct": 30.73,
+      "band": [
+        10.48,
+        50.98
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_amc_prior"
+      ],
+      "drivers": {
+        "baseline_vol": 10.595,
+        "catalyst_weight": 2.9
+      },
+      "note": "Reported after yesterday's close"
+    },
+    {
+      "symbol": "CBRG",
+      "rank": 10,
+      "expected_move_pct": 30.72,
+      "band": [
+        10.48,
+        50.96
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 19.643,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.117
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "CRWU",
+      "rank": 11,
+      "expected_move_pct": 30.49,
+      "band": [
+        10.4,
+        50.59
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 19.281,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.13
+      },
+      "note": "2.1x normal volume"
+    },
+    {
+      "symbol": "SNXX",
+      "rank": 12,
+      "expected_move_pct": 27.79,
+      "band": [
+        9.48,
+        46.11
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 19.853,
+        "catalyst_weight": 1.4
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "CBRX",
+      "rank": 13,
+      "expected_move_pct": 27.33,
+      "band": [
+        9.32,
+        45.35
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 19.525,
+        "catalyst_weight": 1.4
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "MLKN",
+      "rank": 14,
+      "expected_move_pct": 18.18,
+      "band": [
+        6.2,
+        30.16
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_amc_prior"
+      ],
+      "drivers": {
+        "baseline_vol": 4.55,
+        "catalyst_weight": 2.9,
+        "rvol_bump": 1.378
+      },
+      "note": "Reported after yesterday's close; 8.2x normal volume"
+    },
+    {
+      "symbol": "ACN",
+      "rank": 15,
+      "expected_move_pct": 15.74,
+      "band": [
+        5.37,
+        26.11
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_bmo"
+      ],
+      "drivers": {
+        "baseline_vol": 4.322,
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.175
+      },
+      "note": "Reports before the open; 2.6x normal volume"
+    }
+  ],
+  "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
+}
