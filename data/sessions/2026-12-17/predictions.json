@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-17",
   "prior_session": "2026-12-16",
-  "generated_at_et": "2026-12-16T20:58:19.581561-05:00",
+  "generated_at_et": "2026-12-17T01:25:02.970932-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,35 +15,15 @@
   ],
   "counts": {
     "universe": 67,
-    "scored": 53,
-    "skipped": 14,
+    "scored": 50,
+    "skipped": 17,
     "published": 15
   },
   "macro_events": [],
   "predictions": [
     {
-      "symbol": "MB",
-      "rank": 1,
-      "expected_move_pct": 68.45,
-      "band": [
-        23.34,
-        113.55
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "earnings_bmo",
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 15.256,
-        "catalyst_weight": 3.1,
-        "rvol_bump": 1.447
-      },
-      "note": "Reports before the open; 1993.0x normal volume"
-    },
-    {
       "symbol": "CBRZ",
-      "rank": 2,
+      "rank": 1,
       "expected_move_pct": 66.76,
       "band": [
         22.77,
@@ -62,7 +42,7 @@
     },
     {
       "symbol": "NWGL",
-      "rank": 3,
+      "rank": 2,
       "expected_move_pct": 61.17,
       "band": [
         20.86,
@@ -81,7 +61,7 @@
     },
     {
       "symbol": "ANNX",
-      "rank": 4,
+      "rank": 3,
       "expected_move_pct": 44.95,
       "band": [
         15.33,
@@ -100,7 +80,7 @@
     },
     {
       "symbol": "HCAI",
-      "rank": 5,
+      "rank": 4,
       "expected_move_pct": 41.78,
       "band": [
         14.25,
@@ -119,7 +99,7 @@
     },
     {
       "symbol": "CORD",
-      "rank": 6,
+      "rank": 5,
       "expected_move_pct": 34.13,
       "band": [
         11.64,
@@ -138,7 +118,7 @@
     },
     {
       "symbol": "SNDQ",
-      "rank": 7,
+      "rank": 6,
       "expected_move_pct": 33.95,
       "band": [
         11.58,
@@ -157,7 +137,7 @@
     },
     {
       "symbol": "LAES",
-      "rank": 8,
+      "rank": 7,
       "expected_move_pct": 32.48,
       "band": [
         11.08,
@@ -176,7 +156,7 @@
     },
     {
       "symbol": "SKIL",
-      "rank": 9,
+      "rank": 8,
       "expected_move_pct": 32.21,
       "band": [
         10.98,
@@ -195,7 +175,7 @@
     },
     {
       "symbol": "FCEL",
-      "rank": 10,
+      "rank": 9,
       "expected_move_pct": 30.73,
       "band": [
         10.48,
@@ -213,7 +193,7 @@
     },
     {
       "symbol": "CBRG",
-      "rank": 11,
+      "rank": 10,
       "expected_move_pct": 30.72,
       "band": [
         10.48,
@@ -232,7 +212,7 @@
     },
     {
       "symbol": "CRWU",
-      "rank": 12,
+      "rank": 11,
       "expected_move_pct": 30.49,
       "band": [
         10.4,
@@ -251,7 +231,7 @@
     },
     {
       "symbol": "SNXX",
-      "rank": 13,
+      "rank": 12,
       "expected_move_pct": 27.79,
       "band": [
         9.48,
@@ -269,7 +249,7 @@
     },
     {
       "symbol": "CBRX",
-      "rank": 14,
+      "rank": 13,
       "expected_move_pct": 27.33,
       "band": [
         9.32,
@@ -287,7 +267,7 @@
     },
     {
       "symbol": "MLKN",
-      "rank": 15,
+      "rank": 14,
       "expected_move_pct": 18.18,
       "band": [
         6.2,
@@ -303,6 +283,25 @@
         "rvol_bump": 1.378
       },
       "note": "Reported after yesterday's close; 8.2x normal volume"
+    },
+    {
+      "symbol": "ACN",
+      "rank": 15,
+      "expected_move_pct": 15.74,
+      "band": [
+        5.37,
+        26.11
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "earnings_bmo"
+      ],
+      "drivers": {
+        "baseline_vol": 4.322,
+        "catalyst_weight": 3.1,
+        "rvol_bump": 1.175
+      },
+      "note": "Reports before the open; 2.6x normal volume"
     }
   ],
   "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
