@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-21T21:49:20.207882-05:00",
+  "built_at_et": "2026-12-22T02:03:22.003649-05:00",
   "cycle": {
-    "at_et": "2026-12-21T21:49:20.207656-05:00",
+    "at_et": "2026-12-22T02:03:22.003441-05:00",
     "phase": "refresh",
     "target_session": "2026-12-22",
     "display_session": "2026-12-22",
     "locked": false
   },
-  "seconds_to_lock": 38139,
+  "seconds_to_lock": 22897,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2026-12-22",
     "prior_session": "2026-12-21",
-    "generated_at_et": "2026-12-21T21:49:20.206643-05:00",
+    "generated_at_et": "2026-12-22T02:03:22.002513-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -32,15 +32,34 @@
     ],
     "counts": {
       "universe": 63,
-      "scored": 42,
-      "skipped": 21,
+      "scored": 44,
+      "skipped": 19,
       "published": 15
     },
     "macro_events": [],
     "predictions": [
       {
-        "symbol": "JUNS",
+        "symbol": "BOLD",
         "rank": 1,
+        "expected_move_pct": 104.98,
+        "band": [
+          35.8,
+          174.16
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 51.812,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.447
+        },
+        "note": "325.8x normal volume"
+      },
+      {
+        "symbol": "JUNS",
+        "rank": 2,
         "expected_move_pct": 71.46,
         "band": [
           24.37,
@@ -59,7 +78,7 @@
       },
       {
         "symbol": "JAGX",
-        "rank": 2,
+        "rank": 3,
         "expected_move_pct": 50.3,
         "band": [
           17.15,
@@ -78,7 +97,7 @@
       },
       {
         "symbol": "EUDA",
-        "rank": 3,
+        "rank": 4,
         "expected_move_pct": 45.25,
         "band": [
           15.43,
@@ -97,7 +116,7 @@
       },
       {
         "symbol": "DGNX",
-        "rank": 4,
+        "rank": 5,
         "expected_move_pct": 39.2,
         "band": [
           13.37,
@@ -113,25 +132,6 @@
           "rvol_bump": 1.447
         },
         "note": "75.5x normal volume"
-      },
-      {
-        "symbol": "LNOK",
-        "rank": 5,
-        "expected_move_pct": 32.23,
-        "band": [
-          10.99,
-          53.47
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 15.907,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "54.7x normal volume"
       },
       {
         "symbol": "ATPC",
@@ -153,8 +153,27 @@
         "note": "1193.2x normal volume"
       },
       {
-        "symbol": "HEPS",
+        "symbol": "CSBR",
         "rank": 7,
+        "expected_move_pct": 27.05,
+        "band": [
+          9.22,
+          44.88
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 13.35,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.447
+        },
+        "note": "3781.3x normal volume"
+      },
+      {
+        "symbol": "HEPS",
+        "rank": 8,
         "expected_move_pct": 23.49,
         "band": [
           8.01,
@@ -173,7 +192,7 @@
       },
       {
         "symbol": "ASTX",
-        "rank": 8,
+        "rank": 9,
         "expected_move_pct": 23.24,
         "band": [
           7.93,
@@ -192,7 +211,7 @@
       },
       {
         "symbol": "SOXL",
-        "rank": 9,
+        "rank": 10,
         "expected_move_pct": 21.51,
         "band": [
           7.34,
@@ -209,8 +228,27 @@
         "note": "Elevated baseline volatility"
       },
       {
+        "symbol": "CTY",
+        "rank": 11,
+        "expected_move_pct": 20.99,
+        "band": [
+          7.16,
+          34.82
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 13.891,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.079
+        },
+        "note": "Elevated baseline volatility"
+      },
+      {
         "symbol": "VKTX",
-        "rank": 10,
+        "rank": 12,
         "expected_move_pct": 20.31,
         "band": [
           6.93,
@@ -226,44 +264,6 @@
           "rvol_bump": 1.284
         },
         "note": "4.8x normal volume"
-      },
-      {
-        "symbol": "ONDL",
-        "rank": 11,
-        "expected_move_pct": 19.48,
-        "band": [
-          6.64,
-          32.31
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 11.498,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.21
-        },
-        "note": "3.2x normal volume"
-      },
-      {
-        "symbol": "GSHR",
-        "rank": 12,
-        "expected_move_pct": 18.01,
-        "band": [
-          6.14,
-          29.88
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 8.889,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "25.4x normal volume"
       },
       {
         "symbol": "EPAC",
