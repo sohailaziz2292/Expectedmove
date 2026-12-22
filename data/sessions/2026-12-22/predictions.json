@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-22",
   "prior_session": "2026-12-21",
-  "generated_at_et": "2026-12-21T21:20:30.328701-05:00",
+  "generated_at_et": "2026-12-21T21:49:20.206643-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,34 +15,15 @@
   ],
   "counts": {
     "universe": 63,
-    "scored": 44,
-    "skipped": 19,
+    "scored": 42,
+    "skipped": 21,
     "published": 15
   },
   "macro_events": [],
   "predictions": [
     {
-      "symbol": "BOLD",
-      "rank": 1,
-      "expected_move_pct": 104.98,
-      "band": [
-        35.8,
-        174.16
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 51.812,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "325.8x normal volume"
-    },
-    {
       "symbol": "JUNS",
-      "rank": 2,
+      "rank": 1,
       "expected_move_pct": 71.46,
       "band": [
         24.37,
@@ -61,7 +42,7 @@
     },
     {
       "symbol": "JAGX",
-      "rank": 3,
+      "rank": 2,
       "expected_move_pct": 50.3,
       "band": [
         17.15,
@@ -80,7 +61,7 @@
     },
     {
       "symbol": "EUDA",
-      "rank": 4,
+      "rank": 3,
       "expected_move_pct": 45.25,
       "band": [
         15.43,
@@ -99,7 +80,7 @@
     },
     {
       "symbol": "DGNX",
-      "rank": 5,
+      "rank": 4,
       "expected_move_pct": 39.2,
       "band": [
         13.37,
@@ -118,7 +99,7 @@
     },
     {
       "symbol": "LNOK",
-      "rank": 6,
+      "rank": 5,
       "expected_move_pct": 32.23,
       "band": [
         10.99,
@@ -137,7 +118,7 @@
     },
     {
       "symbol": "ATPC",
-      "rank": 7,
+      "rank": 6,
       "expected_move_pct": 29.55,
       "band": [
         10.08,
@@ -155,27 +136,8 @@
       "note": "1193.2x normal volume"
     },
     {
-      "symbol": "CSBR",
-      "rank": 8,
-      "expected_move_pct": 27.05,
-      "band": [
-        9.22,
-        44.88
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 13.35,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "3781.3x normal volume"
-    },
-    {
       "symbol": "HEPS",
-      "rank": 9,
+      "rank": 7,
       "expected_move_pct": 23.49,
       "band": [
         8.01,
@@ -194,7 +156,7 @@
     },
     {
       "symbol": "ASTX",
-      "rank": 10,
+      "rank": 8,
       "expected_move_pct": 23.24,
       "band": [
         7.93,
@@ -213,7 +175,7 @@
     },
     {
       "symbol": "SOXL",
-      "rank": 11,
+      "rank": 9,
       "expected_move_pct": 21.51,
       "band": [
         7.34,
@@ -231,7 +193,7 @@
     },
     {
       "symbol": "VKTX",
-      "rank": 12,
+      "rank": 10,
       "expected_move_pct": 20.31,
       "band": [
         6.93,
@@ -247,6 +209,44 @@
         "rvol_bump": 1.284
       },
       "note": "4.8x normal volume"
+    },
+    {
+      "symbol": "ONDL",
+      "rank": 11,
+      "expected_move_pct": 19.48,
+      "band": [
+        6.64,
+        32.31
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 11.498,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.21
+      },
+      "note": "3.2x normal volume"
+    },
+    {
+      "symbol": "GSHR",
+      "rank": 12,
+      "expected_move_pct": 18.01,
+      "band": [
+        6.14,
+        29.88
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 8.889,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "25.4x normal volume"
     },
     {
       "symbol": "EPAC",
