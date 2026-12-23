@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2026-12-23",
   "prior_session": "2026-12-22",
-  "generated_at_et": "2026-12-22T20:27:43.874741-05:00",
+  "generated_at_et": "2026-12-23T01:28:00.363496-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 48,
-    "scored": 43,
-    "skipped": 5,
+    "scored": 42,
+    "skipped": 6,
     "published": 15
   },
   "macro_events": [],
@@ -189,26 +189,8 @@
       "note": "Elevated baseline volatility"
     },
     {
-      "symbol": "CBRG",
-      "rank": 10,
-      "expected_move_pct": 26.22,
-      "band": [
-        8.94,
-        43.5
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 18.729,
-        "catalyst_weight": 1.4
-      },
-      "note": "Elevated baseline volatility"
-    },
-    {
       "symbol": "BIOA",
-      "rank": 11,
+      "rank": 10,
       "expected_move_pct": 26.2,
       "band": [
         8.93,
@@ -227,7 +209,7 @@
     },
     {
       "symbol": "COHX",
-      "rank": 12,
+      "rank": 11,
       "expected_move_pct": 25.86,
       "band": [
         8.82,
@@ -241,6 +223,25 @@
         "baseline_vol": 17.373,
         "catalyst_weight": 1.4,
         "rvol_bump": 1.063
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "COHQ",
+      "rank": 12,
+      "expected_move_pct": 25.76,
+      "band": [
+        8.78,
+        42.73
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 17.195,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.07
       },
       "note": "Elevated baseline volatility"
     },
