@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-23T09:05:47.462802-05:00",
+  "built_at_et": "2026-12-23T11:59:47.596253-05:00",
   "cycle": {
-    "at_et": "2026-12-23T09:05:47.462590-05:00",
-    "phase": "locked",
+    "at_et": "2026-12-23T11:59:47.595965-05:00",
+    "phase": "session",
     "target_session": "2026-12-23",
     "display_session": "2026-12-23",
     "locked": true
   },
-  "seconds_to_lock": 83952,
+  "seconds_to_lock": 73512,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -331,7 +331,7 @@
     "history": []
   },
   "phase_copy": {
-    "label": "Locked",
-    "detail": "Frozen at 8:25 ET. This list will not change before the bell."
+    "label": "Market open",
+    "detail": "Today's list, read-only. Tomorrow's opens at 5:00 PM ET."
   }
 }
