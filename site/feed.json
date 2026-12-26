@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-25T19:12:12.885334-05:00",
+  "built_at_et": "2026-12-25T20:17:05.919253-05:00",
   "cycle": {
-    "at_et": "2026-12-25T19:12:12.885158-05:00",
-    "phase": "draft",
+    "at_et": "2026-12-25T20:17:05.919007-05:00",
+    "phase": "refresh",
     "target_session": "2026-12-28",
     "display_session": "2026-12-28",
     "locked": false
   },
-  "seconds_to_lock": 220367,
+  "seconds_to_lock": 216474,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,8 +19,8 @@
     "schema_version": 3,
     "target_session": "2026-12-28",
     "prior_session": "2026-12-24",
-    "generated_at_et": "2026-12-25T19:12:12.883681-05:00",
-    "phase": "draft",
+    "generated_at_et": "2026-12-25T20:17:05.917994-05:00",
+    "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
     "sources": [
@@ -189,27 +189,8 @@
         "note": "Elevated baseline volatility"
       },
       {
-        "symbol": "XIFR",
-        "rank": 9,
-        "expected_move_pct": 23.2,
-        "band": [
-          7.91,
-          38.49
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 11.452,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "13.7x normal volume"
-      },
-      {
         "symbol": "SMST",
-        "rank": 10,
+        "rank": 9,
         "expected_move_pct": 23.02,
         "band": [
           7.85,
@@ -227,7 +208,7 @@
       },
       {
         "symbol": "MSTZ",
-        "rank": 11,
+        "rank": 10,
         "expected_move_pct": 22.81,
         "band": [
           7.78,
@@ -245,7 +226,7 @@
       },
       {
         "symbol": "ONDL",
-        "rank": 12,
+        "rank": 11,
         "expected_move_pct": 20.88,
         "band": [
           7.12,
@@ -263,8 +244,44 @@
         "note": "2.3x normal volume"
       },
       {
-        "symbol": "NVDA",
+        "symbol": "MSTU",
+        "rank": 12,
+        "expected_move_pct": 19.84,
+        "band": [
+          6.76,
+          32.91
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 14.168,
+          "catalyst_weight": 1.4
+        },
+        "note": "Elevated baseline volatility"
+      },
+      {
+        "symbol": "DJCO",
         "rank": 13,
+        "expected_move_pct": 10.37,
+        "band": [
+          3.54,
+          17.2
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "earnings_bmo"
+        ],
+        "drivers": {
+          "baseline_vol": 3.345,
+          "catalyst_weight": 3.1
+        },
+        "note": "Reports before the open"
+      },
+      {
+        "symbol": "NVDA",
+        "rank": 14,
         "expected_move_pct": 6.92,
         "band": [
           2.36,
@@ -283,7 +300,7 @@
       },
       {
         "symbol": "TSLA",
-        "rank": 14,
+        "rank": 15,
         "expected_move_pct": 5.86,
         "band": [
           2.0,
@@ -296,25 +313,6 @@
         ],
         "drivers": {
           "baseline_vol": 4.188,
-          "catalyst_weight": 1.4
-        },
-        "note": "Reprices on scheduled macro data"
-      },
-      {
-        "symbol": "QQQ",
-        "rank": 15,
-        "expected_move_pct": 2.95,
-        "band": [
-          1.01,
-          4.9
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "macro_sensitive",
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 2.11,
           "catalyst_weight": 1.4
         },
         "note": "Reprices on scheduled macro data"
@@ -331,7 +329,7 @@
     "history": []
   },
   "phase_copy": {
-    "label": "Building tomorrow",
-    "detail": "First pass on the next session. Names will be added and dropped overnight."
+    "label": "Refreshing overnight",
+    "detail": "Rebuilding as earnings confirmations and after-hours prices arrive."
   }
 }
