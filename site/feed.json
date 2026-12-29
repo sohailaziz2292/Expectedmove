@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-28T22:09:31.896545-05:00",
+  "built_at_et": "2026-12-28T22:50:02.604599-05:00",
   "cycle": {
-    "at_et": "2026-12-28T22:09:31.896262-05:00",
+    "at_et": "2026-12-28T22:50:02.604433-05:00",
     "phase": "refresh",
     "target_session": "2026-12-29",
     "display_session": "2026-12-29",
     "locked": false
   },
-  "seconds_to_lock": 36928,
+  "seconds_to_lock": 34497,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2026-12-29",
     "prior_session": "2026-12-28",
-    "generated_at_et": "2026-12-28T22:09:31.895277-05:00",
+    "generated_at_et": "2026-12-28T22:50:02.603765-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -32,8 +32,8 @@
     ],
     "counts": {
       "universe": 53,
-      "scored": 42,
-      "skipped": 11,
+      "scored": 44,
+      "skipped": 9,
       "published": 15
     },
     "macro_events": [],
@@ -191,8 +191,27 @@
         "note": "109.2x normal volume"
       },
       {
-        "symbol": "BDAI",
+        "symbol": "CTW",
         "rank": 9,
+        "expected_move_pct": 28.86,
+        "band": [
+          9.84,
+          47.88
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 14.245,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.447
+        },
+        "note": "1784.8x normal volume"
+      },
+      {
+        "symbol": "BDAI",
+        "rank": 10,
         "expected_move_pct": 27.75,
         "band": [
           9.46,
@@ -211,7 +230,7 @@
       },
       {
         "symbol": "XRX",
-        "rank": 10,
+        "rank": 11,
         "expected_move_pct": 27.1,
         "band": [
           9.24,
@@ -230,7 +249,7 @@
       },
       {
         "symbol": "CRML",
-        "rank": 11,
+        "rank": 12,
         "expected_move_pct": 21.18,
         "band": [
           7.22,
@@ -246,25 +265,6 @@
           "rvol_bump": 1.44
         },
         "note": "11.5x normal volume"
-      },
-      {
-        "symbol": "SPPL",
-        "rank": 12,
-        "expected_move_pct": 20.96,
-        "band": [
-          7.15,
-          34.78
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 10.346,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "3100.2x normal volume"
       },
       {
         "symbol": "NVDA",
