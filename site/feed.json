@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-29T21:01:26.970138-05:00",
+  "built_at_et": "2026-12-30T02:03:51.730803-05:00",
   "cycle": {
-    "at_et": "2026-12-29T21:01:26.969864-05:00",
+    "at_et": "2026-12-30T02:03:51.730676-05:00",
     "phase": "refresh",
     "target_session": "2026-12-30",
     "display_session": "2026-12-30",
     "locked": false
   },
-  "seconds_to_lock": 41013,
+  "seconds_to_lock": 22868,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2026-12-30",
     "prior_session": "2026-12-29",
-    "generated_at_et": "2026-12-29T21:01:26.968594-05:00",
+    "generated_at_et": "2026-12-30T02:03:51.729768-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -115,8 +115,27 @@
         "note": "1602.1x normal volume"
       },
       {
-        "symbol": "IONZ",
+        "symbol": "CSAI",
         "rank": 5,
+        "expected_move_pct": 36.78,
+        "band": [
+          12.54,
+          61.01
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 18.151,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.447
+        },
+        "note": "43.5x normal volume"
+      },
+      {
+        "symbol": "IONZ",
+        "rank": 6,
         "expected_move_pct": 36.07,
         "band": [
           12.3,
@@ -135,7 +154,7 @@
       },
       {
         "symbol": "CRMX",
-        "rank": 6,
+        "rank": 7,
         "expected_move_pct": 35.67,
         "band": [
           12.16,
@@ -154,7 +173,7 @@
       },
       {
         "symbol": "IONX",
-        "rank": 7,
+        "rank": 8,
         "expected_move_pct": 28.12,
         "band": [
           9.59,
@@ -173,7 +192,7 @@
       },
       {
         "symbol": "NCT",
-        "rank": 8,
+        "rank": 9,
         "expected_move_pct": 27.98,
         "band": [
           9.54,
@@ -192,7 +211,7 @@
       },
       {
         "symbol": "IONL",
-        "rank": 9,
+        "rank": 10,
         "expected_move_pct": 26.05,
         "band": [
           8.88,
@@ -211,7 +230,7 @@
       },
       {
         "symbol": "CCOI",
-        "rank": 10,
+        "rank": 11,
         "expected_move_pct": 25.94,
         "band": [
           8.85,
@@ -230,7 +249,7 @@
       },
       {
         "symbol": "RC",
-        "rank": 11,
+        "rank": 12,
         "expected_move_pct": 23.12,
         "band": [
           7.88,
@@ -246,25 +265,6 @@
           "rvol_bump": 1.195
         },
         "note": "3.0x normal volume"
-      },
-      {
-        "symbol": "VAI",
-        "rank": 12,
-        "expected_move_pct": 21.61,
-        "band": [
-          7.37,
-          35.86
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 10.667,
-          "catalyst_weight": 1.4,
-          "rvol_bump": 1.447
-        },
-        "note": "64.5x normal volume"
       },
       {
         "symbol": "NVDA",
