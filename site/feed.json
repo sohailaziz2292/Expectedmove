@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2026-12-31T20:35:04.732122-05:00",
+  "built_at_et": "2026-12-31T21:03:10.044050-05:00",
   "cycle": {
-    "at_et": "2026-12-31T20:35:04.731904-05:00",
+    "at_et": "2026-12-31T21:03:10.043878-05:00",
     "phase": "refresh",
     "target_session": "2027-01-04",
     "display_session": "2027-01-04",
     "locked": false
   },
-  "seconds_to_lock": 301795,
+  "seconds_to_lock": 300109,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2027-01-04",
     "prior_session": "2026-12-31",
-    "generated_at_et": "2026-12-31T20:35:04.731246-05:00",
+    "generated_at_et": "2026-12-31T21:03:10.042951-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
