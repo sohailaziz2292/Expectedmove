@@ -2,7 +2,7 @@
   "schema_version": 3,
   "target_session": "2027-01-04",
   "prior_session": "2026-12-31",
-  "generated_at_et": "2027-01-01T20:24:05.131047-05:00",
+  "generated_at_et": "2027-01-01T21:07:26.708619-05:00",
   "phase": "refresh",
   "locked": false,
   "locked_at_et": null,
@@ -15,8 +15,8 @@
   ],
   "counts": {
     "universe": 51,
-    "scored": 42,
-    "skipped": 9,
+    "scored": 40,
+    "skipped": 11,
     "published": 15
   },
   "macro_events": [],
@@ -60,27 +60,8 @@
       "note": "27.9x normal volume"
     },
     {
-      "symbol": "WNW",
-      "rank": 3,
-      "expected_move_pct": 78.56,
-      "band": [
-        26.79,
-        130.33
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 38.772,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "127.2x normal volume"
-    },
-    {
       "symbol": "WTF",
-      "rank": 4,
+      "rank": 3,
       "expected_move_pct": 45.54,
       "band": [
         15.53,
@@ -99,7 +80,7 @@
     },
     {
       "symbol": "APVO",
-      "rank": 5,
+      "rank": 4,
       "expected_move_pct": 44.16,
       "band": [
         15.06,
@@ -118,7 +99,7 @@
     },
     {
       "symbol": "CYCU",
-      "rank": 6,
+      "rank": 5,
       "expected_move_pct": 43.76,
       "band": [
         14.92,
@@ -136,27 +117,8 @@
       "note": "44.3x normal volume"
     },
     {
-      "symbol": "COPR",
-      "rank": 7,
-      "expected_move_pct": 38.95,
-      "band": [
-        13.28,
-        64.61
-      ],
-      "confidence": 0.62,
-      "catalysts": [
-        "momentum_carryover"
-      ],
-      "drivers": {
-        "baseline_vol": 19.221,
-        "catalyst_weight": 1.4,
-        "rvol_bump": 1.447
-      },
-      "note": "1134.5x normal volume"
-    },
-    {
       "symbol": "DFLI",
-      "rank": 8,
+      "rank": 6,
       "expected_move_pct": 38.34,
       "band": [
         13.07,
@@ -175,7 +137,7 @@
     },
     {
       "symbol": "CPOP",
-      "rank": 9,
+      "rank": 7,
       "expected_move_pct": 34.82,
       "band": [
         11.87,
@@ -194,7 +156,7 @@
     },
     {
       "symbol": "TONX",
-      "rank": 10,
+      "rank": 8,
       "expected_move_pct": 29.56,
       "band": [
         10.08,
@@ -213,7 +175,7 @@
     },
     {
       "symbol": "ZECX",
-      "rank": 11,
+      "rank": 9,
       "expected_move_pct": 27.04,
       "band": [
         9.22,
@@ -232,7 +194,7 @@
     },
     {
       "symbol": "SOXL",
-      "rank": 12,
+      "rank": 10,
       "expected_move_pct": 19.08,
       "band": [
         6.51,
@@ -247,6 +209,43 @@
         "catalyst_weight": 1.4
       },
       "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "MRNX",
+      "rank": 11,
+      "expected_move_pct": 17.3,
+      "band": [
+        5.9,
+        28.7
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 12.357,
+        "catalyst_weight": 1.4
+      },
+      "note": "Elevated baseline volatility"
+    },
+    {
+      "symbol": "INBS",
+      "rank": 12,
+      "expected_move_pct": 15.69,
+      "band": [
+        5.35,
+        26.04
+      ],
+      "confidence": 0.62,
+      "catalysts": [
+        "momentum_carryover"
+      ],
+      "drivers": {
+        "baseline_vol": 7.745,
+        "catalyst_weight": 1.4,
+        "rvol_bump": 1.447
+      },
+      "note": "174.5x normal volume"
     },
     {
       "symbol": "NVDA",
