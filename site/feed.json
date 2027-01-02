@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "built_at_et": "2027-01-01T12:55:31.130125-05:00",
+  "built_at_et": "2027-01-01T20:24:05.132203-05:00",
   "cycle": {
-    "at_et": "2027-01-01T12:55:31.129916-05:00",
-    "phase": "closed",
+    "at_et": "2027-01-01T20:24:05.132025-05:00",
+    "phase": "refresh",
     "target_session": "2027-01-04",
     "display_session": "2027-01-04",
     "locked": false
   },
-  "seconds_to_lock": 242968,
+  "seconds_to_lock": 216054,
   "next_lock_et": "08:25",
   "deadline_et": "08:30",
   "status": {
@@ -19,7 +19,7 @@
     "schema_version": 3,
     "target_session": "2027-01-04",
     "prior_session": "2026-12-31",
-    "generated_at_et": "2027-01-01T02:30:00.257072-05:00",
+    "generated_at_et": "2027-01-01T20:24:05.131047-05:00",
     "phase": "refresh",
     "locked": false,
     "locked_at_et": null,
@@ -115,8 +115,27 @@
         "note": "61.0x normal volume"
       },
       {
-        "symbol": "CYCU",
+        "symbol": "APVO",
         "rank": 5,
+        "expected_move_pct": 44.16,
+        "band": [
+          15.06,
+          73.26
+        ],
+        "confidence": 0.62,
+        "catalysts": [
+          "momentum_carryover"
+        ],
+        "drivers": {
+          "baseline_vol": 21.793,
+          "catalyst_weight": 1.4,
+          "rvol_bump": 1.447
+        },
+        "note": "805.0x normal volume"
+      },
+      {
+        "symbol": "CYCU",
+        "rank": 6,
         "expected_move_pct": 43.76,
         "band": [
           14.92,
@@ -135,7 +154,7 @@
       },
       {
         "symbol": "COPR",
-        "rank": 6,
+        "rank": 7,
         "expected_move_pct": 38.95,
         "band": [
           13.28,
@@ -154,7 +173,7 @@
       },
       {
         "symbol": "DFLI",
-        "rank": 7,
+        "rank": 8,
         "expected_move_pct": 38.34,
         "band": [
           13.07,
@@ -173,7 +192,7 @@
       },
       {
         "symbol": "CPOP",
-        "rank": 8,
+        "rank": 9,
         "expected_move_pct": 34.82,
         "band": [
           11.87,
@@ -192,7 +211,7 @@
       },
       {
         "symbol": "TONX",
-        "rank": 9,
+        "rank": 10,
         "expected_move_pct": 29.56,
         "band": [
           10.08,
@@ -211,7 +230,7 @@
       },
       {
         "symbol": "ZECX",
-        "rank": 10,
+        "rank": 11,
         "expected_move_pct": 27.04,
         "band": [
           9.22,
@@ -230,7 +249,7 @@
       },
       {
         "symbol": "SOXL",
-        "rank": 11,
+        "rank": 12,
         "expected_move_pct": 19.08,
         "band": [
           6.51,
@@ -242,24 +261,6 @@
         ],
         "drivers": {
           "baseline_vol": 13.629,
-          "catalyst_weight": 1.4
-        },
-        "note": "Elevated baseline volatility"
-      },
-      {
-        "symbol": "MRNX",
-        "rank": 12,
-        "expected_move_pct": 17.3,
-        "band": [
-          5.9,
-          28.7
-        ],
-        "confidence": 0.62,
-        "catalysts": [
-          "momentum_carryover"
-        ],
-        "drivers": {
-          "baseline_vol": 12.357,
           "catalyst_weight": 1.4
         },
         "note": "Elevated baseline volatility"
@@ -303,23 +304,23 @@
         "note": "Reprices on scheduled macro data"
       },
       {
-        "symbol": "NMZ",
+        "symbol": "QQQ",
         "rank": 15,
-        "expected_move_pct": 3.41,
+        "expected_move_pct": 2.75,
         "band": [
-          1.16,
-          5.66
+          0.94,
+          4.57
         ],
         "confidence": 0.62,
         "catalysts": [
-          "earnings_bmo"
+          "macro_sensitive",
+          "momentum_carryover"
         ],
         "drivers": {
-          "baseline_vol": 0.992,
-          "catalyst_weight": 3.1,
-          "rvol_bump": 1.11
+          "baseline_vol": 1.967,
+          "catalyst_weight": 1.4
         },
-        "note": "Reports before the open"
+        "note": "Reprices on scheduled macro data"
       }
     ],
     "disclaimer": "Expected absolute move only \u2014 no directional view, no recommendation. Informational research output, not investment advice."
@@ -333,7 +334,7 @@
     "history": []
   },
   "phase_copy": {
-    "label": "Closed",
-    "detail": "Markets are closed. Next list opens at 5:00 PM ET the evening before."
+    "label": "Refreshing overnight",
+    "detail": "Rebuilding as earnings confirmations and after-hours prices arrive."
   }
 }
